@@ -1,0 +1,60 @@
+.card {
+    -fx-background-radius: 5; 
+    -fx-effect: dropshadow(gaussian, black, 0,10,1,1);    
+}
+
+.card:disabled {
+    -fx-background-radius: 5; 
+    -fx-effect: dropshadow(gaussian, black, 0,10,1,1);   
+    -fx-opacity: 1.0;
+}
+
+.botones {
+    -fx-padding:  0 0 0 0;
+    -fx-border-color: transparent;
+    -fx-border-width: 0;
+    -fx-background-radius: 30;
+    -fx-background-color: #6fbdd4;
+    -fx-font-family: "Segoe UI", Helvetica, Arial, sans-serif;
+    -fx-font-size: 11pt;
+    -fx-text-fill: black;
+}
+
+.botones:hover{
+    -fx-background-color: #81cfe2;
+    -fx-underline: true;
+}
+
+.botones:pressed, .button:default:hover:pressed
+{
+    -fx-background-color: #1381a1;
+    -fx-text-fill: white;
+}
+
+.textos {
+    -fx-text-fill: #ff0000;
+    -fx-effect: dropshadow(gaussian, black, 0,0,1,1);
+    -fx-font-size: 13pt;
+    -fx-font-family: "Arial bold", Helvetica, Arial, sans-serif;
+    -fx-text-alignment : center;
+}
+
+.contadores {
+    -fx-text-fill: #1c99e0;
+    -fx-effect: dropshadow(gaussian, black, 0,10,1,1); 
+      -fx-font-family: "Arial black", Helvetica, Arial, sans-serif;
+    -fx-font-size: 34pt;
+
+}
+
+
+#tabla {
+    -fx-background-color: #88a0e6;
+    -fx-background-radius: 10; 
+}
+
+#fondo {
+    -fx-background-image: url("assets/interfaz/fondo.jpg");    
+}
+
+
